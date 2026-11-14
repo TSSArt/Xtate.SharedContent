@@ -13,7 +13,7 @@ Xtate.SharedContent is a NuGet `contentFiles` package containing compatibility a
 | `Xtate.SharedContent/PackageContent/contentFiles/any/any/Properties` | Source injected into consuming projects |
 | `Xtate.SharedContent.sln` | Repository solution |
 
-The package project targets `net11.0`, `net10.0`, `net9.0`, `net8.0`, `netstandard2.0`, and `net462`. There is currently no test project.
+The package project targets `net11.0`, `net10.0`, `netstandard2.0`, and `net472`. There is currently no test project.
 
 ## Architecture
 

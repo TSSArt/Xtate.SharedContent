@@ -22,7 +22,7 @@ dotnet build Xtate.SharedContent.sln
 dotnet pack Xtate.SharedContent/Xtate.SharedContent.csproj
 ```
 
-The package project targets `net11.0`, `net10.0`, `net9.0`, `net8.0`, `netstandard2.0`, and `net462`.
+The package project targets `net11.0`, `net10.0`, `netstandard2.0`, and `net472`.
 
 ## Shared coding rules
 
