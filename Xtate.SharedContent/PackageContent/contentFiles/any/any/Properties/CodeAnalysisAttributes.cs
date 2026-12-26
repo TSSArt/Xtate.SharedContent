@@ -180,9 +180,8 @@ namespace System.Diagnostics.CodeAnalysis
 		/// <summary>Specifies that the method will not return if the associated Boolean parameter is passed the specified value.</summary>
 		/// <remarks>Initializes the attribute with the specified parameter value.</remarks>
 		/// <param name="parameterValue">
-		///     The condition parameter value. Code after the method will be considered unreachable by diagnostics if the argument
-		///     to
-		///     the associated parameter matches this value.
+		///     The condition parameter value. Code after the method will be considered unreachable by diagnostics if the
+		///     argument to the associated parameter matches this value.
 		/// </param>
 		public DoesNotReturnIfAttribute(bool parameterValue)
 		{
